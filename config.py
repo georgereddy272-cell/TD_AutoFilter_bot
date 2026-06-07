@@ -1,8 +1,4 @@
-#========================================================================
-# Don't Remove Credit Tg - @TDBotDev
-# Subscribe YouTube Channel For Amazing Bot https://youtube.com/@TDBotDev
-# Ask Doubt on telegram https://t.me/TDBotDev
-#========================================================================
+
 import os
 import random
 from dotenv import load_dotenv
@@ -10,9 +6,9 @@ from dotenv import load_dotenv
 # config.py
 load_dotenv()
 
-API_ID = int(os.environ.get("API_ID", "289611"))
-API_HASH = os.environ.get("API_HASH", "fa3796dbdec1ef151aca5f14815d06")
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "7718666640:AAFYQFT2PP2WSiN-lGLssp9qg5bhvUbk")
+API_ID = int(os.environ.get("API_ID", "36291506"))
+API_HASH = os.environ.get("API_HASH", "f42c7c900993420a1d9c9b4a9722d209")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8905134594:AAFx8i6buk9dZcI6cG_anly95hWOG8WN6Sw")
 
 # Search Settings
 DB_CHANNEL_ID = int(os.environ.get("DB_CHANNEL_ID", "-1003067419"))
@@ -21,25 +17,25 @@ MAX_RESULTS = int(os.environ.get("MAX_RESULTS", 10))
 
 # Help and About Texts
 HELP_TEXT = os.environ.get("HELP_TEXT", "📖 **Help Menu**\n\n1. Send any movie or series name to search.\n2. Use the quality and language filters to narrow down results.\n3. Click on the file name to receive it instantly.")
-ABOUT_TEXT = os.environ.get("ABOUT_TEXT", "❄️ **About This Bot**\n\nThis is a high-speed file storage and search bot for CineVerse users. It indexes thousands of files and provides them with minimal delay.\n\nDeveloper: [ @TDBotDev ]")
+ABOUT_TEXT = os.environ.get("ABOUT_TEXT", "❄️ **About This Bot**\n\nThis is a high-speed file storage and search bot for CineVerse users. It indexes thousands of files and provides them with minimal delay.\n\nDeveloper: [ 📂Fɪʟᴇɴᴀᴍᴇ :- @Official_HDL - ]")
 
 # Database Settings
-MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://tdaniuser:cPdMT253KSZpE11Z@helper.wallqjf.mongodb.net/?retryWrites=true&w=majority&appName=Helper")
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Koushik:Koushik@cluster0.4zfogob.mongodb.net/?appName=Cluster0")
 DATABASE_NAME = os.environ.get("DATABASE_NAME", "autofilebot")
 COLLECTION_NAME = "files"
 
 # Optional settings
-OWNER_ID = int(os.environ.get("OWNER_ID", "1573111356"))
-ADMINS = [int(x) for x in os.environ.get("ADMINS", "1573111356").split(",") if x]  # multiple admins allowed ("8475661555","8475661555")
+OWNER_ID = int(os.environ.get("OWNER_ID", "8634263734"))
+ADMINS = [int(x) for x in os.environ.get("ADMINS", "8634263734").split(",") if x]  # multiple admins allowed ("8634263734","8634263734")
 
 # Force Subscribe Settings
 # Updated to multiple channels as per user request
-FORCE_SUB_CHANNELS = [int(x) for x in os.environ.get("FORCE_SUB_CHANNELS", "-1002497059972").split(",") if x] # multiple force sub allowed ("-1003511440278","-1003511440278")
+FORCE_SUB_CHANNELS = [int(x) for x in os.environ.get("FORCE_SUB_CHANNELS", "-1003937655908").split(",") if x] # multiple force sub allowed ("-1003877453269","-1003891112382")
 ADMIN_IDS = ADMINS + [OWNER_ID]
 FORCE_SUB_TEXT = os.environ.get("FORCE_SUB_TEXT", "📥 **Please join our channels to use this bot!**\n\nDue to high server load, only subscribers can search files.")
 
 # Updates Link
-UPDATES = os.environ.get("UPDATES", "https://t.me/Team_TD_Links")
+UPDATES = os.environ.get("UPDATES", "https://t.me/TeluguMoviesHDL")
 
 # Auto-Delete Settings
 AUTO_DELETE_TIME = os.environ.get("AUTO_DELETE_TIME", "30s") # Format: 30s, 1m, 1h, 1d or '0' to disable
@@ -75,8 +71,3 @@ BOT_COMMANDS = [
     ("reset", "❌ Total reset (only owner)")
 ]
 
-#========================================================================
-# Don't Remove Credit Tg - @TDBotDev
-# Subscribe YouTube Channel For Amazing Bot https://youtube.com/@TDBotDev
-# Ask Doubt on telegram https://t.me/TDBotDev
-#========================================================================
