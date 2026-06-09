@@ -24,7 +24,7 @@ ABOUT_TEXT = os.environ.get("ABOUT_TEXT", "❄️ **About This Bot**\n\nThis is 
 
 # Database Settings
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Koushik:Koushik@cluster0.grt2fod.mongodb.net/?appName=Cluster0")
-DATABASE_NAME = os.environ.get("DATABASE_NAME", "Official_HDL"_NAME = "files"
+DATABASE_NAME = os.environ.get("DATABASE_NAME", "Official_HDL"COLLECTION_NAME = "files"
 
 # Optional settings
 OWNER_ID = int(os.environ.get("OWNER_ID", "8634263734"))
