@@ -1,4 +1,7 @@
 #=======================================================================
+# Don't Remove Credit Tg - @TDBotDev
+# Subscribe YouTube Channel For Amazing Bot https://youtube.com/@TDBotDev
+# Ask Doubt on telegram https://t.me/TDBotDev
 #========================================================================
 import os
 import random
@@ -67,6 +70,7 @@ BOT_COMMANDS = [
     ("delete_file", "🗑️ Delete your DB files (admin)"),
     ("broadcast", "⚡ Broadcast message (admin)"),
     ("status", "👀 Bot statistics (admin)"),
+    ("ban" , "🚫 Ban Member (admin)"),
     ("reset", "❌ Total reset (only owner)")
 ]
 
