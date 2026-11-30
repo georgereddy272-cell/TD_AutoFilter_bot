@@ -9,7 +9,7 @@ load_dotenv()
 
 API_ID = int(os.environ.get("API_ID", "39281538"))
 API_HASH = os.environ.get("API_HASH", "6f9f175958d81cf4606ab7e9ff7f3821")
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8905134594:AAFx8i6buk9dZcI6cG_anly95hWOG8WN6Sw")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9201480762:AAHoJokWGiyybNZ1hwaRPGG69a6gsOxbxWI")
 # Search Settings
 DB_CHANNEL_ID = int(os.environ.get("DB_CHANNEL_ID", "-1006084989419"))
 START_TEXT = os.environ.get("START_TEXT", "🚀 Welcome to CineVerse Ultra\n\n🎬 Movies • Series • Anime • Episodes — All in One Place\n⚡ Lightning Fast Search with Smart Auto Filters\n🧠 Auto Detect Language • Quality • Seasons\n\n📂 Continue Watching • 🔥 Trending • ▶️ One Click Play\n\n🔍 Just send any name (movie / series / file) to start exploring")
