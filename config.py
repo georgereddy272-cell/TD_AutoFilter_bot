@@ -11,7 +11,7 @@ API_ID = int(os.environ.get("API_ID", "39281538"))
 API_HASH = os.environ.get("API_HASH", "6f9f175958d81cf4606ab7e9ff7f3821")
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "8905134594:AAFx8i6buk9dZcI6cG_anly95hWOG8WN6Sw")
 # Search Settings
-DB_CHANNEL_ID = int(os.environ.get("DB_CHANNEL_ID", "-1003999059111"))
+DB_CHANNEL_ID = int(os.environ.get("DB_CHANNEL_ID", "-1006084989419"))
 START_TEXT = os.environ.get("START_TEXT", "🚀 Welcome to CineVerse Ultra\n\n🎬 Movies • Series • Anime • Episodes — All in One Place\n⚡ Lightning Fast Search with Smart Auto Filters\n🧠 Auto Detect Language • Quality • Seasons\n\n📂 Continue Watching • 🔥 Trending • ▶️ One Click Play\n\n🔍 Just send any name (movie / series / file) to start exploring")
 MAX_RESULTS = int(os.environ.get("MAX_RESULTS", 10))
 
@@ -24,12 +24,12 @@ MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Official_HDL:aKMTXFe17DBD
 DATABASE_NAME = os.environ.get("DATABASE_NAME", "Official_HDL"COLLECTION_NAME = "files"
 
 # Optional settings
-OWNER_ID = int(os.environ.get("OWNER_ID", "8634263734"))
-ADMINS = [int(x) for x in os.environ.get("ADMINS", "8634263734").split(",") if x] 
+OWNER_ID = int(os.environ.get("OWNER_ID", "7971813219"))
+ADMINS = [int(x) for x in os.environ.get("ADMINS", "7971813219").split(",") if x] 
 
 # Force Subscribe Settings
 # Updated to multiple channels as per user request
-FORCE_SUB_CHANNELS = [int(x) for x in os.environ.get("FORCE_SUB_CHANNELS", "-1003937655908").split(",") if x] # multiple force sub allowed ("-1003877453269","-1003877453269")
+FORCE_SUB_CHANNELS = [int(x) for x in os.environ.get("FORCE_SUB_CHANNELS", "-1005651719687").split(",") if x] # multiple force sub allowed ("-1003938840378","-1005644172646")
 ADMIN_IDS = ADMINS + [OWNER_ID]
 FORCE_SUB_TEXT = os.environ.get("FORCE_SUB_TEXT", "📥 **Please join our channels to use this bot!**\n\nDue to high server load, only subscribers can search files.")
 
