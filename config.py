@@ -1,7 +1,4 @@
-#========================================================================
-# Don't Remove Credit Tg - @TDBotDev
-# Subscribe YouTube Channel For Amazing Bot https://youtube.com/@TDBotDev
-# Ask Doubt on telegram https://t.me/TDBotDev
+#=======================================================================
 #========================================================================
 import os
 import random
@@ -10,8 +7,8 @@ from dotenv import load_dotenv
 # config.py
 load_dotenv()
 
-API_ID = int(os.environ.get("API_ID", "36291506"))
-API_HASH = os.environ.get("API_HASH", "f42c7c900993420a1d9c9b4a9722d209")
+API_ID = int(os.environ.get("API_ID", "39281538"))
+API_HASH = os.environ.get("API_HASH", "6f9f175958d81cf4606ab7e9ff7f3821")
 BOT_TOKEN = os.environ.get("BOT_TOKEN", "8905134594:AAFx8i6buk9dZcI6cG_anly95hWOG8WN6Sw")
 # Search Settings
 DB_CHANNEL_ID = int(os.environ.get("DB_CHANNEL_ID", "-1003999059111"))
@@ -23,7 +20,7 @@ HELP_TEXT = os.environ.get("HELP_TEXT", "📖 **Help Menu**\n\n1. Send any movie
 ABOUT_TEXT = os.environ.get("ABOUT_TEXT", "❄️ **About This Bot**\n\nThis is a high-speed file storage and search bot for CineVerse users. It indexes thousands of files and provides them with minimal delay.\n\nDeveloper: [ @Official_HDL ")
 
 # Database Settings
-MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Koushik:Koushik@cluster0.grt2fod.mongodb.net/?appName=Cluster0")
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Official_HDL:aKMTXFe17DBDszKT@officialhdl.0zbqp2w.mongodb.net/?appName=Cluster0")
 DATABASE_NAME = os.environ.get("DATABASE_NAME", "Official_HDL"COLLECTION_NAME = "files"
 
 # Optional settings
