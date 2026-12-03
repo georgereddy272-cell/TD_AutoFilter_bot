@@ -19,8 +19,8 @@ HELP_TEXT = os.environ.get("HELP_TEXT", "📖 **Help Menu**\n\n1. Send any movie
 ABOUT_TEXT = os.environ.get("ABOUT_TEXT", "❄️ **About This Bot**\n\nThis is a high-speed file storage and search bot for CineVerse users. It indexes thousands of files and provides them with minimal delay.\n\nDeveloper: [ @Official_HDL ")
 
 # Database Settings
-MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://RDX:RDX@cluster0.ckt1p.mongodb.net/RDX?retryWrites=true&w=majority&appName=Cluster0")
-DATABASE_NAME = os.environ.get("DATABASE_NAME", "land"COLLECTION_NAME = "files"
+MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://marvelteluguclips1_db_user:marvelteluguclips1_db_user@cluster0.cuohc6y.mongodb.net/?appName=Cluster0")
+DATABASE_NAME = os.environ.get("DATABASE_NAME", "Marvel"COLLECTION_NAME = "files")
 
 # Optional settings
 OWNER_ID = int(os.environ.get("OWNER_ID", "7971813219"))
