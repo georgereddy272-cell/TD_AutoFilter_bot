@@ -20,7 +20,7 @@ ABOUT_TEXT = os.environ.get("ABOUT_TEXT", "❄️ **About This Bot**\n\nThis is 
 
 # Database Settings
 MONGO_URI = os.environ.get("MONGO_URI", "mongodb+srv://Official_HDL:aKMTXFe17DBDszKT@officialhdl.0zbqp2w.mongodb.net/?appName=Cluster0")
-DATABASE_NAME = os.environ.get("DATABASE_NAME", "db",("COLLECTION_NAME" = "files")
+DATABASE_NAME = os.environ.get("DATABASE_NAME"), "DB",("COLLECTION_NAME" = "files")
 
 # Optional settings
 OWNER_ID = int(os.environ.get("OWNER_ID", "7971813219"))
@@ -65,8 +65,6 @@ BOT_COMMANDS = [
     ("help", "🆘 How to use the bot"),
     ("delete_file", "🗑️ Delete your DB files (admin)"),
     ("broadcast", "⚡ Broadcast message (admin)"),
-    ("ban","🚫 ban Mamber (admin)"),
-    (unban" " unban Mamber (admin)"),
     ("status", "👀 Bot statistics (admin)"),
     ("reset", "❌ Total reset (only owner)")
 ]
