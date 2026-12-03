@@ -65,6 +65,8 @@ BOT_COMMANDS = [
     ("help", "🆘 How to use the bot"),
     ("delete_file", "🗑️ Delete your DB files (admin)"),
     ("broadcast", "⚡ Broadcast message (admin)"),
+    ("ban","🚫 ban Mamber (admin)"),
+    (unban" " unban Mamber (admin)"),
     ("status", "👀 Bot statistics (admin)"),
     ("reset", "❌ Total reset (only owner)")
 ]
